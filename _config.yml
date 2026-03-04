@@ -15,7 +15,7 @@ footer_text: >
 keywords: medical image analysis, deep learning, point cloud, multi-modality  # add your own keywords or leave empty
 
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: favicon_white.ico #⚛️ the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+icon: femoral_head.ico #⚛️ the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
 url: https://rio98.github.io # the base hostname & protocol for your site
 baseurl: # the subpath of your site, e.g. /blog/
