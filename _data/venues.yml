@@ -1,6 +1,28 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+"MICCAI":
+  url: https://miccai.org/
+  color: "#1d4ed8"
 
-"PhysRev":
-  url: https://journals.aps.org/
+"IJCARS":
+  url: https://link.springer.com/journal/11548
+  color: "#0284c7"
+
+"JOA":
+  url: https://www.arthroplastyjournal.org/
+  color: "#0f766e"
+
+"JAP":
+  url: https://journals.physiology.org/journal/jappl
+  color: "#0d9488"
+
+"IFMIA":
+  color: "#4f46e5"
+
+"IEICE-MI":
+  url: https://www.ieice.org/
+  color: "#6366f1"
+
+"JAMIT":
+  color: "#7c3aed"
+
+"SMU":
+  color: "#475569"

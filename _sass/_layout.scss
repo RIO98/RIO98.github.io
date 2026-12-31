@@ -1,50 +1,46 @@
 /******************************************************************************
- * Content
+ * Content Layout
  ******************************************************************************/
 
 body {
-  padding-bottom: 70px;
+  padding-bottom: 0;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   color: var(--global-text-color);
   background-color: var(--global-bg-color);
+  background-image: var(--global-hero-glow);
+  background-repeat: no-repeat;
+  background-size: 100% 560px;
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.65;
 
   h1, h2, h3, h4, h5, h6 {
-    scroll-margin-top: 66px;
+    font-family: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+    letter-spacing: -0.02em;
+    scroll-margin-top: 76px;
   }
 }
 
 body.fixed-top-nav {
-  // Add some padding for the nav-bar.
-  padding-top: 56px;
+  padding-top: 64px;
 }
 
 body.sticky-bottom-footer {
-  // Remove padding below footer.
   padding-bottom: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+body.sticky-bottom-footer > .container {
+  flex: 1 0 auto;
 }
 
 .container {
   max-width: $max-content-width;
 }
 
-// Profile
 .profile {
   img {
     width: 100%;
   }
 }
-
-// TODO: redefine content layout.
-
-
-/******************************************************************************
- * Publications
- ******************************************************************************/
-
-// TODO: redefine publications layout.
-
-
-/*****************************************************************************
-* Projects
-*****************************************************************************/
-
-// TODO: redefine projects layout.

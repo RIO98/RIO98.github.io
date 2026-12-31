@@ -1,66 +1,64 @@
 ---
 layout: default
 ---
+<!-- _layouts/about.html -->
+<div class="post">
+  <section class="hero-section">
+    <div class="hero-copy">
+      <div class="hero-eyebrow">
+        <i class="fas fa-circle" style="font-size: 0.45rem;"></i>
+        <span>{{ page.eyebrow | default: "Yokohama, Japan" }}</span>
+      </div>
+      <h1 class="hero-name">
+        {% if site.title == "blank" -%}{{ site.first_name }} {{ site.last_name }}{%- else -%}{{ site.title }}{%- endif %}
+      </h1>
+      <p class="hero-role">{{ page.role }}</p>
+      <p class="hero-affiliation">{{ page.affiliation }}</p>
 
-<!-- about.html -->
-      <div class="post">
-        <header class="post-header">
-          <h1 class="post-title">
-           {% if site.title == "blank" -%}<span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }} {{ site.last_name }}{%- else -%}{{ site.title }}{%- endif %}
-          </h1>
-          <p class="desc">{{ page.subtitle }}</p>
-        </header>
+      {% if page.hero_tags %}
+      <div class="hero-tags">
+        {% for tag in page.hero_tags %}
+        <span class="hero-tag">{{ tag }}</span>
+        {% endfor %}
+      </div>
+      {% endif %}
 
-        <article>
-          {% if page.profile -%}
-          <div class="profile float-{%- if page.profile.align == 'left' -%}left{%- else -%}right{%- endif -%}">
-            {%- if page.profile.image %}
-              {%- assign profile_image_path = page.profile.image | prepend: 'assets/img/' -%}
+      <div class="hero-actions">
+        <a class="cta-btn primary" href="{{ '/publications/' | relative_url }}"><i class="fas fa-book-open"></i> Publications</a>
+        <a class="cta-btn" href="{{ '/assets/pdf/cv.pdf' | relative_url }}" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> CV (PDF)</a>
+        {% if site.github_username %}
+        <a class="cta-btn" href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+        {% endif %}
+        {% if site.linkedin_username %}
+        <a class="cta-btn" href="https://www.linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        {% endif %}
+        {% if site.email %}
+        <a class="cta-btn" href="mailto:{{ site.email | encode_email }}"><i class="fas fa-envelope"></i> Email</a>
+        {% endif %}
+      </div>
+    </div>
 
-              {% if page.profile.image_circular %}
-                {%- assign profile_image_class = "img-fluid z-depth-1 rounded-circle" -%}
-              {% else %}
-                {%- assign profile_image_class = "img-fluid z-depth-1 rounded" -%}
-              {% endif %}
+    {% if page.profile and page.profile.image %}
+    <div class="hero-photo">
+      {%- assign profile_image_path = page.profile.image | prepend: 'assets/img/' -%}
+      {% include figure.html
+        path=profile_image_path
+        alt=page.profile.alt
+        class="img-fluid"
+      -%}
+    </div>
+    {% endif %}
+  </section>
 
-              {% include figure.html 
-              path=profile_image_path 
-              class=profile_image_class
-              alt=page.profile.image -%}
-            {% endif -%}
-            {%- if page.profile.address %}
-            <div class="address">
-              {{ page.profile.address }}
-            </div>
-            {%- endif %}
-          </div>
-          {%- endif %}
+  <article class="about-prose">
+    {{ content }}
+  </article>
 
-          <div class="clearfix">
-            {{ content }}
-          </div>
+  {% if page.news -%}
+    {%- include news.html %}
+  {%- endif %}
 
-          {% if page.news -%}
-          <!-- News -->
-          {%- include news.html %}
-          {%- endif %}
-          {% if page.selected_papers -%}
-            <!-- Selected papers -->
-            {%- include selected_papers.html %}
-          {%- endif %}
-          {%- if page.social %}
-          <!-- Social -->
-          <div class="social">
-            <div class="contact-icons">
-            {% include social.html %}
-            </div>
-
-            <div class="contact-note">
-              {{ site.contact_note }}
-            </div>
-            
-          </div>
-          {%- endif %}
-        </article>
-
+  {% if page.selected_papers -%}
+    {%- include selected_papers.html %}
+  {%- endif %}
 </div>

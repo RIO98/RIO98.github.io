@@ -3,34 +3,77 @@
   contents:
     - name: Full Name
       value: Ganping Li
+    - name: Current Role
+      value: Senior Image Algorithm Engineer, OPPO Japan Research Center
+    - name: Location
+      value: Yokohama, Japan
+    - name: Email
+      value: <a href="mailto:li-rio@outlook.com">li-rio@outlook.com</a>
     - name: Languages
-      value: Chinese <em>native</em>, English, Japanese
+      value: Chinese (Native), English (TOEIC 930 / TOEFL 94), Japanese (JLPT N1)
 
 - title: Experience
   type: time_table
   contents:
     - title: Senior Image Algorithm Engineer
       institution: OPPO Japan Research Center, Yokohama, Japan
-      year: 2025.08 - present
+      year: 2025.08 – Present
+      description:
+        - Collaborative R&D of mobile camera image algorithms with OPPO Shenzhen headquarters.
+        - Developed a lightweight AI prefusion algorithm for mobile HDR imaging based on optical flow, reducing artifacts by ~80% versus prior CV baselines.
+        - Optimized optical flow alignment via joint training for downstream ISP pipelines.
     - title: Image Algorithm Engineer (Internship)
       institution: OPPO Japan Research Center, Yokohama, Japan
-      year: 2024.11 - 2025.01
+      year: 2024.11 – 2025.01
+      description:
+        - Developed a lightweight background brightness auto-adjustment model for mobile portrait photography.
     - title: Research Staff (Internship)
       institution: Boehringer Ingelheim (The Kobe Pharma Research Institute), Kobe, Japan
-      year: 2024.09 - 2024.11
+      year: 2024.09 – 2024.11
+      description:
+        - Built generative and physical-property regression models for tablet formulation optimization on 500+ pharmaceutical excipients.
     - title: Machine Learning Engineer (Internship)
       institution: ExaWizards Inc., Tokyo, Japan
-      year: 2023.08 - 2023.09
+      year: 2023.08 – 2023.09
+      description:
+        - Built detection, multi-object tracking (MOT), and action recognition pipelines for temporal behavioral anomaly detection.
 
 - title: Education
   type: time_table
   contents:
-    - title: PhD
-      institution: Nara Institute of Science and Technology, Nara, Japan
-      year: 2025.06
+    - title: Ph.D. in Engineering
+      institution: Nara Institute of Science and Technology (NAIST), Nara, Japan
+      year: 2022.10 – 2025.06
+      description:
+        - "Dissertation: <em>Efficient Annotation and Deformation Prediction for Musculoskeletal Analysis</em>."
+        - Advised by Prof. Yoshito Otake and Prof. Yoshinobu Sato.
     - title: Master of Engineering
-      institution: Nara Institute of Science and Technology, Nara, Japan
-      year: 2022.09
+      institution: Nara Institute of Science and Technology (NAIST), Nara, Japan
+      year: 2020.10 – 2022.09
     - title: Bachelor of Engineering
       institution: Southern Medical University, Guangzhou, China
-      year: 2020.06
+      year: 2016.09 – 2020.06
+
+- title: Honors & Awards
+  type: list
+  contents:
+    - <strong>Google Scholar Travel Grant</strong> (2024)
+    - <strong>Silver Medal</strong>, 16th "Challenge Cup" National Undergraduate Academic Science &amp; Technology Competition
+    - <strong>Grand Prize (Top Tier)</strong>, 5th National Undergraduate Biomedical Engineering Design Competition
+    - <strong>Software Copyright</strong>, Machine Learning-based Intelligent Diagnosis and Treatment System for Gastrointestinal Tumors V1.0 (Reg. No. 2019SR0287536, PRC)
+
+- title: Academic Service
+  type: map
+  contents:
+    - name: Conference Reviewer
+      value: MICCAI 2025, ShapeMI 2024
+    - name: Journal Reviewer
+      value: International Journal of Computer Assisted Radiology and Surgery (IJCARS, 2024)
+
+- title: Technical Skills
+  type: map
+  contents:
+    - name: Programming
+      value: Python, C++, MATLAB, R
+    - name: Frameworks & Tools
+      value: PyTorch, MONAI, OpenCV, VTK, ITK, SimpleITK, Git, Docker, AWS (SageMaker, S3, ECR)
