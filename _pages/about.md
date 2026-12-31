@@ -1,26 +1,42 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle:  Medical Image Analysis, <a href='https://link.springer.com/article/10.1007/s11548-024-03065-7'>Active Learning</a>, <a href='https://link.springer.com/chapter/10.1007/978-3-031-72384-1_35'>Point Cloud Analysis</a>, <a href='https://link.springer.com/chapter/10.1007/978-3-032-04927-8_49'>Multi-modality Survival Rate Prediction</a>.
+eyebrow: "Yokohama, Japan · Open to Research Collaboration"
+role: "Senior Image Algorithm Engineer @ OPPO Japan Research Center"
+affiliation: "Ph.D. in Engineering, Nara Institute of Science and Technology (NAIST), 2025"
+hero_tags:
+  - Mobile Imaging & HDR
+  - Optical Flow
+  - Medical Image Analysis
+  - 3D Shape Prediction
+  - Bayesian Active Learning
 profile:
-  align: right
   image: me_and_cow.jpg
-  image_circular: false # crops the image to make it circular
-  address: >
-
-news: false  # includes a list of news items
-selected_papers: false # includes a list of papers marked as "selected={true}"
-social: false  # includes social icons at the bottom of the page
+  alt: "Ganping Li portrait"
+news: true
+selected_papers: true
+social: false
 ---
 
 I am a Senior Image Algorithm Engineer at **OPPO Japan Research Center**, specializing in Computer Vision and Mobile Imaging. I received my Ph.D. from **Nara Institute of Science and Technology (NAIST)** in 2025, advised by Prof. Yoshito Otake and Prof. Yoshinobu Sato.
 
-My research interests lie at the intersection of **Computer Vision**, **Medical Image Analysis**, and **Active Learning**. I am particularly focused on efficient annotation strategies (Bayesian Active Learning), 3D geometric representation (Point Cloud Analysis), and multimodal predictive modeling.
+Currently, I work on collaborative R&D for mobile camera imaging algorithms—developing lightweight AI prefusion pipelines for HDR imaging and optimizing optical flow models for on-device deployment. During my doctoral research, I focused on annotation-efficient learning (Bayesian Active Learning), 3D geometric shape modeling, and multi-modality survival prediction.
 
-Currently, I am working on collaborative R&D of mobile camera image algorithms, developing lightweight AI prefusion algorithms for HDR imaging and optimizing optical flow models for mobile devices.
-
-### Research Interests
-* **Computer Vision:** HDR Imaging, Optical Flow, ISP Pipeline.
-* **Medical AI:** 3D Shape Prediction, Survival Analysis, Segmentation.
-* **Machine Learning:** Bayesian Active Learning, Uncertainty Estimation. 
+<div class="interest-grid">
+  <div class="interest-card">
+    <div class="interest-icon"><i class="fas fa-camera"></i></div>
+    <h3>Computer Vision &amp; Mobile Imaging</h3>
+    <p>Lightweight AI HDR prefusion, optical flow alignment, and end-to-end ISP algorithm optimization for mobile devices.</p>
+  </div>
+  <div class="interest-card">
+    <div class="interest-icon"><i class="fas fa-brain"></i></div>
+    <h3>Medical Image Analysis</h3>
+    <p>3D femoral shape prediction, label-tokenized survival analysis for ONFH, and musculoskeletal segmentation across CT &amp; MRI.</p>
+  </div>
+  <div class="interest-card">
+    <div class="interest-icon"><i class="fas fa-project-diagram"></i></div>
+    <h3>Efficient Machine Learning</h3>
+    <p>Bayesian active learning, uncertainty estimation, hybrid representation sampling, and label-efficient multimodal modeling.</p>
+  </div>
+</div>
